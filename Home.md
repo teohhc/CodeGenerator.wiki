@@ -5,7 +5,7 @@ The concept is:
 ![image](https://github.com/user-attachments/assets/d92dde8d-b272-4f2a-a0c6-e371da285d9b)
 2. Use of excel as a configuration file. Allowing information to be organized in sheets, columns and rows. Below is an example of excel configuration:
 ![image](https://github.com/user-attachments/assets/ed3d7dfd-aff5-429b-8f0c-71d12fd8b5d9)
-3. USe of templates to quickly create the needed codes. Functions and expressions supported by the CodeGenerator are enclosed within "##".
+3. Use of templates to quickly create the needed codes. Functions and expressions supported by the CodeGenerator are enclosed within "##".
 ![image](https://github.com/user-attachments/assets/958eee7f-5750-410c-9faf-8aba676f4f40)
 
 The generated code will have comments to indicate which template is being use:
