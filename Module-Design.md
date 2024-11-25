@@ -9,6 +9,6 @@ The following are to be adhered:
 * Config: configurable path
 * MainSetup:
   + Mandatory columns (BlockName, PlaceHolder, CodeBlockID)
-  + Additional columns can be added but each column is designed to point to a group of sheets (main sheet is without "-" and sub sheets will have the main sheet name before the "-": <main sheet>, <main sheet>-<sub sheet>)
+  + Additional columns can be added but each column is designed to point to a group of sheets (main sheet is without "-" and sub sheets will have the main sheet name before the "-": `<main sheet>, <main sheet>-<sub sheet>`)
 * TemplateSet: mandatory
 * Variables: mandatory sheet but optional to fill
