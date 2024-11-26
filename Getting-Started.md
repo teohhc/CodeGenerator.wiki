@@ -1,7 +1,7 @@
 ## Prerequisites:
 1. jupyter-lab
 
-## Clone the repo to your local machine:
+## Clone Repo:
 git clone https://github.com/teohhc/CodeGenerator.git
 
 ## Running it:
@@ -12,7 +12,7 @@ grep http jupyter-lab.log
 
 <img width="698" alt="image" src="https://github.com/user-attachments/assets/3df4de5b-74f2-410f-b993-6d0413448be6">
 
-## Opening the python GUI on the browser:
+## Code Editor:
 
 cut & paste the URL
 
