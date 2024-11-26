@@ -1,9 +1,9 @@
-## Supported Customizations:
+## Supported Customizations
 1. customized sheets
 2. customized parsing rules
 3. customized methods to support the parsing
 
-## Constraints To Adhere:
+## Constraints To Adhere
 1. configuration excel:
 * genCodeCfg.xls
 2. sheets on the excel:
