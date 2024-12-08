@@ -35,3 +35,24 @@ Following must be provided:
 * The "%put" in the template generated the output in the log.  
 ![image](https://github.com/user-attachments/assets/aec4ae5a-f249-47a6-b066-d2896c272c68)
 
+### Bare Code Explained
+* Import the necessary python libraries.  
+![image](https://github.com/user-attachments/assets/e6284c5d-326f-4cb7-b2c2-7219201adad8)
+* Import of the custom CodeGenerator libraries.  
+![image](https://github.com/user-attachments/assets/a865f198-9e9e-4293-af12-23f417cc7616)
+* The main routine.
+![image](https://github.com/user-attachments/assets/545933c3-4c64-4bdd-8d33-e9919d243d40)
+* Dictionary setup for template comments.  
+![image](https://github.com/user-attachments/assets/1cbd55f6-4a42-488f-8573-e18e7dd74b13)
+* Parsing rule setup.  
+![image](https://github.com/user-attachments/assets/ea9a02a4-6241-41db-87d4-af15a2301928)
+* Containers to store the information used by the CodeGenerator.  
+![image](https://github.com/user-attachments/assets/f36a1208-557a-4e24-8a71-78914b918372)
+* Specify where the excel configuration file is.  
+![image](https://github.com/user-attachments/assets/c2581bc6-d9f9-4d5b-941c-d07f7da18824)
+* Initialization of file utility that comes with the CodeGenerator library.  
+![image](https://github.com/user-attachments/assets/ffcf8e28-a602-41bb-b9c3-96e40e930f2a)
+* Initialization of tree utility that comes with the CodeGenerator library.
+![image](https://github.com/user-attachments/assets/bb8cf667-02f9-4fa6-929c-c80a2743ea81)
+* Calling of the main routine.  
+![image](https://github.com/user-attachments/assets/f56328a9-bb47-4cda-9892-cedb76c42397)
