@@ -3,6 +3,7 @@ All examples can be found in the Example directory
 # Basic (10 mins read)
 This demonstrates the code base needed without any customizations.
 
+### Mandatory
 Following must be provided:
 1. Configuration file:
 * Config sheet:  
@@ -26,7 +27,7 @@ Following must be provided:
 * The "Num" is the second parameter in "##RESOLVEVAR([param1],[param2])##".   
 ![image](https://github.com/user-attachments/assets/0368e95d-3dac-45f2-9a5c-521b223ecdd7)
 
-# Output
+### Output
 * This is the original source code before being replaced with the generated code.  
 ![image](https://github.com/user-attachments/assets/d621917b-f40e-4c81-8834-407cebbad941)
 * The generated code for this example is a SAS program.  
