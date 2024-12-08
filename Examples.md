@@ -1,6 +1,6 @@
 All examples can be found in the Example directory
 
-# Basic
+# Basic (10 mins read)
 This demonstrates the code base needed without any customizations.
 
 Following must be provided:
